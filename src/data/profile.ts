@@ -76,7 +76,7 @@ export const photos = [
   [formal, "Formal gathering"],
   [outing, "Evening with colleagues"],
   [cafe, "Café break"],
-  [desk, "Professional portrait"],
+  // [desk, "Professional portrait"],
 ];
 export const email = "abumusaahmedipi@gmail.com";
 export const linkedin = "https://www.linkedin.com/in/md-abu-musa-443002257/";
