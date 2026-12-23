@@ -1,18 +1,18 @@
-import { useLayoutEffect, useRef } from "react";
 import { motion } from "framer-motion";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import {
-  Download,
   ArrowUpRight,
-  MapPin,
-  GraduationCap,
-  BriefcaseBusiness,
-  Globe2,
   BookOpen,
+  BriefcaseBusiness,
+  Download,
+  Globe2,
+  GraduationCap,
+  MapPin,
 } from "lucide-react";
-import photo from "../assets/musa.webp";
+import { useLayoutEffect, useRef } from "react";
 import cv from "../assets/Md-Abu-Musa-CV.pdf";
+import photo from "../assets/musa.webp";
 gsap.registerPlugin(ScrollTrigger);
 export const Home = () => {
   const art = useRef<HTMLDivElement>(null);
@@ -71,7 +71,17 @@ export const Home = () => {
             <i />
           </div>
           <div className="portrait">
-            <img src={photo} alt="Md Abu Musa" fetchPriority="high" />
+            {/* <img src={photo} alt="Md Abu Musa" fetchPriority="high" /> */}
+            {/* Image loading performance improved */}
+            <img
+              src={photo}
+              alt="Md Abu Musa"
+              width={1254}
+              height={1254}
+              loading="eager"
+              fetchPriority="high"
+              decoding="async"
+            />
           </div>
           <div className="badge flex items-center gap-3">
             <span>
