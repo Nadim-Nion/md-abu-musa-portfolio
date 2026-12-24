@@ -166,3 +166,20 @@ export const photos: GalleryPhoto[] = [
     "Celebrating with my team at Future Study Abroad, Malaysia.",
   ],
 ];
+
+export const educationData = [
+  {
+    id: 1,
+    year: "2026",
+    degree: "MBA in Healthcare Management",
+    institution: "Lincoln University College",
+    location: "Malaysia",
+  },
+  {
+    id: 2,
+    year: "2010",
+    degree: "BA in Arabic Language & Literature",
+    institution: "Islamic University",
+    location: "Kushtia, Bangladesh",
+  },
+];
