@@ -1,21 +1,23 @@
-import award from "../assets/award.webp";
-import gift from "../assets/gift.webp";
-import aviation from "../assets/aviation.webp";
-import meeting from "../assets/meeting.webp";
-import conference from "../assets/conference.webp";
-import campus from "../assets/campus.webp";
-import office from "../assets/office.webp";
-import reception from "../assets/reception.webp";
-import flight from "../assets/flight.webp";
-import formal from "../assets/formal.webp";
-import outing from "../assets/outing.webp";
-import cafe from "../assets/cafe.webp";
-import desk from "../assets/portrait.webp";
-import team from "../assets/team.webp";
-import college from "../assets/college.webp";
-import event from "../assets/event.webp";
-import budget from "../assets/budget.webp";
-import ibn from "../assets/ibn.webp";
+// Gallery Images
+import convocation1 from "../assets/images/convocation-1.webp";
+import convocation2 from "../assets/images/convocation-2.webp";
+import convocation3 from "../assets/images/convocation-3.webp";
+
+import malaysia1 from "../assets/images//malaysia-1.webp";
+import malaysia2 from "../assets/images/malaysia-2.webp";
+import malaysia3 from "../assets/images/malaysia-3.webp";
+
+import pharmaSales from "../assets/images/pharma-sales.webp";
+import nationalConf from "../assets/images/national-conf.webp";
+import zonalBestPerformer from "../assets/images/zonal-best-performer.webp";
+import professionalInteraction from "../assets/images/professional-interaction.webp";
+import manager from "../assets/images/manager.webp";
+import dynamicTeamMember from "../assets/images/dynamic-team-member.webp";
+import annualGroupTour from "../assets/images/annual-group-tour.webp";
+import atMyOffice from "../assets/images/at-my-office.webp";
+import teamMemberCelebration from "../assets/images/team-member-celebration.webp";
+
+
 export const nav = [
   "Home",
   "About",
@@ -58,25 +60,109 @@ export const roles = [
     "I moved from field visits and product promotion into team leadership, becoming Senior Medical Promotion Officer in 2014, Medical Promotion Executive in 2017 and Area Manager in 2020.",
   ],
 ];
-export const photos = [
-  [award, "Certificate presentation"],
-  [college, "Lincoln University College, Malaysia"],
-  [team, "Meeting in Brahmanbaria"],
-  [ibn, "Ibn Sina colleagues"],
-  [budget, "Zonal Budget Meeting 2025"],
-  [event, "With a colleague at the zonal meeting"],
-  [gift, "Team celebration"],
-  [aviation, "Lincoln University College aviation display"],
-  [meeting, "Team meeting"],
-  [conference, "Conference hall"],
-  [campus, "University of Cyberjaya"],
-  [office, "At the office"],
-  [reception, "December 2024 gathering"],
-  [flight, "In flight"],
-  [formal, "Formal gathering"],
-  [outing, "Evening with colleagues"],
-  [cafe, "Café break"],
-  // [desk, "Professional portrait"],
-];
+
 export const email = "abumusaahmedipi@gmail.com";
 export const linkedin = "https://www.linkedin.com/in/md-abu-musa-443002257/";
+
+// Gallery Type
+export type GalleryPhoto = [
+  image: string,
+  title: string,
+  description: string,
+];
+
+// Shared descriptions
+const convocationDescription =
+  "Islamic University, Kushtia, Bangladesh • 2018";
+
+const malaysiaDescription =
+  "International Student Admissions and Recruitment • Future Study Abroad, Malaysia";
+
+// Gallery Data
+export const photos: GalleryPhoto[] = [
+  [
+    convocation1,
+    "4th Convocation",
+    convocationDescription,
+  ],
+  [
+    convocation2,
+    "4th Convocation Ceremony",
+    convocationDescription,
+  ],
+  [
+    convocation3,
+    "4th Convocation Address",
+    convocationDescription,
+  ],
+
+  [
+    malaysia1,
+    "University Visits in Malaysia",
+    malaysiaDescription,
+  ],
+  [
+    malaysia2,
+    "University of Cyberjaya Visit",
+    malaysiaDescription,
+  ],
+  [
+    malaysia3,
+    "Collaboration with Malaysian Universities",
+    malaysiaDescription,
+  ],
+
+  [
+    pharmaSales,
+    "Pharma Sales Leadership for High Performance",
+    "A two-day, methods-based workshop on pharmaceutical sales leadership and high performance.",
+  ],
+
+  [
+    nationalConf,
+    "National Conference 2020",
+    "The Ibn Sina Pharmaceutical Industry Ltd. • Hotel Sea Palace, Cox’s Bazar, Bangladesh.",
+  ],
+
+  [
+    zonalBestPerformer,
+    "Zonal Best Performance Award 2019",
+    "Recognized by The Ibn Sina Pharmaceutical Industry Ltd. for outstanding performance and professional contributions at the zonal level.",
+  ],
+
+  [
+    professionalInteraction,
+    "Professional Interaction with Sales Leadership",
+    "With the National Sales Manager and Regional Sales Manager at the Zonal Conference 2022, One Pharma Ltd., Bangladesh.",
+  ],
+
+  [
+    manager,
+    "Zonal Budget Meeting 2023",
+    "With my National Sales Manager and colleagues at the Zonal Budget Meeting of One Pharma Ltd., Bangladesh.",
+  ],
+
+  [
+    dynamicTeamMember,
+    "Zonal Budget Meeting 2025",
+    "With my dynamic team members at One Pharma Ltd., Bangladesh. Held in December 2024.",
+  ],
+
+  [
+    annualGroupTour,
+    "Annual Group Tour to Cox’s Bazar and Saint Martin’s Island",
+    "Team bonding and corporate engagement with colleagues from The Ibn Sina Pharmaceutical Industry Ltd.",
+  ],
+
+  [
+    atMyOffice,
+    "At My Office as Managing Director",
+    "Future Study Abroad, Malaysia.",
+  ],
+
+  [
+    teamMemberCelebration,
+    "Team Member Celebration",
+    "Celebrating with my team at Future Study Abroad, Malaysia.",
+  ],
+];
