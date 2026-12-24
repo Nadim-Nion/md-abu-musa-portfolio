@@ -73,7 +73,7 @@ export const Education = () => {
               className="
                 h-full w-full origin-top
                 rounded-full
-                bg-gradient-to-b
+                bg-linear-to-b
                 from-teal-400 via-teal-500 to-emerald-600
               "
             />
