@@ -1,7 +1,7 @@
 import { useRef, useEffect } from "react";
 import { X, ArrowLeft, ArrowRight } from "lucide-react";
 import { photos } from "../data/profile";
-import cert from "../assets/training.webp";
+import cert from "../assets/images/certificates/training.webp";
 export const Preview = ({
   index,
   set,
