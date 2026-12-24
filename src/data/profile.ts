@@ -25,6 +25,13 @@ import internationalTravel5 from "../assets/images/international-travel-5.webp";
 import internationalTravel6 from "../assets/images/international-travel-6.webp";
 import internationalTravel7 from "../assets/images/international-travel-7.webp";
 
+// Certificate Images
+import medicalCertificate from "../assets/images/certificates/Certificate-3.webp";
+import databaseCertificate from "../assets/images/certificates/Database_Programming_Certificate.webp";
+import englishCertificate from "../assets/images/certificates/Spoken_English_Course.webp";
+import leadershipCertificate from "../assets/images/certificates/training.webp";
+
+
 export const nav = [
   "Home",
   "About",
@@ -202,3 +209,79 @@ export const educationData = [
     location: "Kushtia, Bangladesh",
   },
 ];
+
+// Certificates Data
+export const certificates = [
+  {
+    id: 1,
+    image: medicalCertificate,
+    title: "Rural Medical Practitioner (RMP) Refresher Training",
+    organization: "Office of the Civil Surgeon, Brahmanbaria",
+    date: "15 November 2022",
+    description:
+      "Completed a 21-day refresher course in primary health care, health education, disease prevention, maternal and child health, diarrhoeal disease control and family planning at Nabinagar Upazila Hospital.",
+  },
+  {
+    id: 2,
+    image: leadershipCertificate,
+    title: "Advanced Leadership & Selling Skills",
+    organization: "The Ibn Sina Pharmaceutical Industry Ltd.",
+    date: "22–23 November 2020",
+    description:
+      "Completed a two-day professional training programme on advanced leadership and selling skills for first-line supervisors at the IPI Training Center, Bosila, Dhaka.",
+  },
+  {
+    id: 3,
+    image: englishCertificate,
+    title: "Spoken English Language Course",
+    organization: "FM Institute",
+    date: "20 October 2012",
+    description:
+      "Successfully completed a 12-week spoken English language course at FM Institute, an English language laboratory and research centre, achieving Grade A.",
+  },
+  {
+    id: 4,
+    image: databaseCertificate,
+    title: "Database Programming",
+    organization: "Bangladesh Technical Education Board, Dhaka",
+    date: "July–December 2011",
+    description:
+      "Successfully completed a six-month, 360-hour National Skill Standard Basic Course in Database Programming, achieving Grade A+. Certificate issued on 24 March 2012.",
+  },
+] as const;
+
+export type Certificate = (typeof certificates)[number];
+
+// Additional Training Data
+export const additionalTraining = [
+  // {
+  //   id: 1,
+  //   year: "2022",
+  //   title: "Rural Medical Practitioner",
+  //   organization: "Primary Health Care, Nabinagar Upazila Hospital",
+  // },
+  // {
+  //   id: 2,
+  //   year: "2020",
+  //   title: "Advanced Leadership Training",
+  //   organization: "The Ibn Sina Pharmaceutical Industry Ltd.",
+  // },
+  {
+    id: 3,
+    year: "2013",
+    title: "English (Elective)",
+    organization: "Moulvibazar Government College",
+  },
+  // {
+  //   id: 4,
+  //   year: "2012",
+  //   title: "Spoken English Language Course",
+  //   organization: "FM Institute",
+  // },
+  // {
+  //   id: 5,
+  //   year: "2011",
+  //   title: "Database Programming",
+  //   organization: "Bangladesh Technical Education Board",
+  // },
+] as const;

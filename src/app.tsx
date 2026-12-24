@@ -96,7 +96,7 @@ export const App = () => {
           <Experience />
           <Education />
           <Research />
-          <Certificates show={() => set(-1)} />
+          <Certificates />
           <Gallery show={set} />
           <Contact />
         </Suspense>
