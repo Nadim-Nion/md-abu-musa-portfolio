@@ -48,12 +48,15 @@ export const Home = () => {
             Md Abu <em>Musa</em>
           </h1>
           <h3>
-            Healthcare Management &amp;
-            <br /> Pharmaceutical Sales
+            Healthcare Management |
+            <br /> Pharmaceutical Sales & Marketing
           </h3>
           <p>
-            I lead pharmaceutical field teams in Bangladesh and study how
-            leadership and marketing shape healthcare services.
+            An MBA-qualified professional with 13 years of pharmaceutical
+            industry experience in sales, marketing, business development, and
+            team leadership. My research interests include strategic leadership,
+            organizational performance, pharmaceutical management, and
+            healthcare management.
           </p>
           <div className="flex flex-wrap gap-3 mt-8">
             <a className="btn" href="#Contact">
