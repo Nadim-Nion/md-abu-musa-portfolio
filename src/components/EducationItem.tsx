@@ -5,7 +5,7 @@ import { educationData } from "../data/profile";
 type EducationItemProps = {
   education: (typeof educationData)[number];
   index: number;
-};
+}; 
 
 export const EducationItem = ({
   education,
