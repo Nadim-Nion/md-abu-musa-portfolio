@@ -2,18 +2,29 @@ export const About = () => (
   <section id="About" className="wrap row">
     <div>
       <small>About me</small>
-      <h2>From fieldwork to research</h2>
+      {/* <h2>From fieldwork to research</h2> */}
+      <h2>From Industry Experience to Academic Research</h2>
     </div>
     <div>
+      {/* <h3>From Industry Experience to Academic Research</h3> */}
       <p>
-        I began my career visiting physicians and pharmacists as a medical
-        representative. As I took on larger territories, my work shifted to
-        coaching teams and deciding where to focus our efforts.
+        My professional journey spans 13 years in the pharmaceutical industry,
+        progressing from Medical Representative to managerial roles, with
+        experience in sales and marketing, strategic planning, business
+        development, and team leadership.
       </p>
       <p>
-        In Malaysia, I worked in international education and completed an MBA in
-        Healthcare Management. I’m now interested in doctoral research on how
-        pharmaceutical companies work with healthcare providers.
+        I hold an MBA in Healthcare Management from Lincoln University College,
+        Malaysia, and a BA in Arabic Language and Literature. My academic and
+        professional background has shaped my interests in healthcare
+        management, strategic management, and pharmaceutical marketing.
+      </p>
+      <p>
+        I aspire to pursue a PhD in Management, Healthcare Management,
+        Healthcare Services Management, or Marketing Management, focusing on
+        healthcare management practices, strategic marketing, leadership
+        effectiveness, organizational performance, and sustainable business
+        development in the healthcare and pharmaceutical sectors.
       </p>
     </div>
   </section>
