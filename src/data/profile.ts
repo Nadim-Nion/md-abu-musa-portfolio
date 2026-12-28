@@ -31,7 +31,6 @@ import databaseCertificate from "../assets/images/certificates/Database_Programm
 import englishCertificate from "../assets/images/certificates/Spoken_English_Course.webp";
 import leadershipCertificate from "../assets/images/certificates/training.webp";
 
-
 export const nav = [
   "Home",
   "About",
@@ -46,32 +45,38 @@ export const roles = [
   [
     "Oct 2026 – Present",
     "Field Manager, Sales & Marketing",
-    "Somatec Pharmaceutical Ltd.",
-    "I supervise medical promotion teams, track territory performance and work with healthcare professionals in Bangladesh.",
+    "Somatec Pharmaceutical Ltd. Bangladesh",
+    "Lead and supervise medical promotion teams to achieve sales and marketing objectives. Monitor territory performance, market trends and business growth opportunities. Strengthen relationships with healthcare professionals and implement promotional strategies.",
   ],
   [
     "Jan – Jun 2026",
     "Managing Director · Part-time",
-    "Future Study Abroad",
-    "I managed the consultancy in Malaysia, coordinated university admissions and developed partnerships for international recruitment.",
+    "Future Study Abroad, Malaysia",
+    "Manage overall consultancy operations and business development activities.Coordinate international university admissions and student recruitment.Develop institutional partnerships and strategic relationships with Malaysian universities.",
   ],
   [
     "Feb – Dec 2025",
     "Education Consultant & International Marketing Officer · Part-time",
-    "Global Assistant Ltd.",
-    "I advised students on study options and worked with Malaysian universities on applications and recruitment.",
+    "Global Assistant Ltd. Malaysia",
+    "Advise prospective students on international education opportunities and admission processes.Coordinate student applications and university admissions.Support international marketing activities and institutional partnerships with Malaysian universities.",
   ],
   [
     "Aug 2022 – Dec 2024",
-    "Senior Area Manager",
-    "One Pharma Ltd.",
-    "I coached regional sales teams and used market trends to plan expansion and assess performance.",
+    "Senior Area Manager (Sales & Marketing)",
+    "One Pharma Ltd. Bangladesh",
+    "Supervised area-level sales operations and guided sales teams to achieve business objectives.Developed territory sales plans, identified market opportunities and monitored sales performance.Motivated and supported team members while ensuring effective execution of sales and marketing strategies.",
   ],
   [
-    "Dec 2011 – Jul 2022",
-    "Medical Representative to Area Manager",
-    "The Ibn Sina Pharmaceutical Industry Ltd.",
-    "I moved from field visits and product promotion into team leadership, becoming Senior Medical Promotion Officer in 2014, Medical Promotion Executive in 2017 and Area Manager in 2020.",
+    "Jan 2020 – Jul 2022",
+    "Area Manager (Sales & Marketing)",
+    "The Ibn Sina Pharmaceutical Industry Ltd. Bangladesh",
+    "Managed area-level sales operations and supervised medical promotion teams.Developed sales plans and monitored territory performance to achieve business targets.Built relationships with healthcare professionals and implemented market development strategies.",
+  ],
+  [
+    "Dec 2011 – Dec 2019",
+    "Medical Representative to Medical Promotion Executive (Sales & Marketing)",
+    "The Ibn Sina Pharmaceutical Industry Ltd. Bangladesh",
+    "Started my career in pharmaceutical field sales, product promotion and healthcare professional engagement.Promoted to Senior Medical Promotion Officer in 2014 and Medical Promotion Executive in 2017.Gained experience in territory management, market development and pharmaceutical marketing.",
   ],
 ];
 
