@@ -1,5 +1,5 @@
-import { roles } from "../data/profile";
 import { motion } from "framer-motion";
+import { roles } from "../data/profile";
 export const Experience = () => (
   <section id="Experience" className="wrap row">
     <div>
@@ -18,7 +18,7 @@ export const Experience = () => (
           <small>{time}</small>
           <h3>{title}</h3>
           <strong>{org}</strong>
-          <p>{desc}</p>
+          <p className="text-justify">{desc}</p>
         </motion.article>
       ))}
     </div>
