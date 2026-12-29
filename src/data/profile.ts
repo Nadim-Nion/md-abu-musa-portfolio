@@ -90,13 +90,28 @@ export type GalleryPhoto = [image: string, title: string, description: string];
 const convocationDescription = "Islamic University, Kushtia, Bangladesh • 2018";
 
 const malaysiaDescription =
-  "International Student Admissions and Recruitment • Future Study Abroad, Malaysia";
+  "Visiting the University of Cyberjaya, Malaysia, and experiencing its academic environment, modern campus facilities, and international higher education setting.";
 
-const internationalTravelDescription =
-  "Travel Memories from Thailand, Singapore, India and Malaysia";
+const malaysiaDescription2 =
+  "Visiting Asia Pacific University of Technology & Innovation (APU), Malaysia, and exploring its modern campus, innovative learning environment, and international academic community.";
+
+const malaysiaTravelDescription3 =
+  "Visiting Taylor’s University, Malaysia, and gaining exposure to its international academic environment, modern campus facilities, and multicultural educational setting.";
+
+const malaysiaTravelDescription4 =
+  "Visiting the iconic Petronas Twin Towers, a symbol of Malaysia’s modern architecture, urban development, and international prominence.";
+
+const singaporeTravelDescription =
+  "Visiting the iconic Marina Bay Sands and experiencing Singapore’s modern architecture, urban development, and vibrant international environment.";
 
 const indiaTravelDescription =
   "Capturing a travel moment at Chennai International Airport, India, as part of my international travel experience and exposure to global connectivity at Kolkata, Vellore and Chennai.";
+
+const thailandTravelDescription =
+  "Exploring Pattaya, Thailand, and experiencing its vibrant tourism, cultural diversity, and international atmosphere.";
+
+const bangladeshTravelDescription =
+  "Beginning my first international journey to Malaysia for higher education, marking an important milestone in my academic journey and personal development.";
 
 // Gallery Data
 export const photos: GalleryPhoto[] = [
@@ -106,8 +121,16 @@ export const photos: GalleryPhoto[] = [
   [convocation3, "4th Convocation Address", convocationDescription],
 
   // International University Visits
-  [malaysia1, "University Visits in Malaysia", malaysiaDescription],
-  [malaysia2, "University of Cyberjaya Visit", malaysiaDescription],
+  [
+    malaysia1,
+    "Academic & International Experience – Asia Pacific University (APU), Malaysia",
+    malaysiaDescription2,
+  ],
+  [
+    malaysia2,
+    "Academic & International Experience – University of Cyberjaya, Malaysia",
+    malaysiaDescription,
+  ],
   [malaysia3, "Collaboration with Malaysian Universities", malaysiaDescription],
 
   // Professional Training & Conferences
@@ -168,50 +191,43 @@ export const photos: GalleryPhoto[] = [
     internationalTravel1,
     // "International Travel & Global Exposure",
     "International Travel and Global Exposure – Chennai International Airport, India",
-    // internationalTravelDescription,
     indiaTravelDescription,
   ],
   [
     internationalTravel2,
     // "International Travel & Global Exposure",
-    "International Travel and Global Exposure – Chennai International Airport, India",
-    // internationalTravelDescription,
-    indiaTravelDescription,
+    "International Travel and Global Exposure – Hazrat Shahjalal International Airport, Bangladesh",
+    bangladeshTravelDescription,
   ],
   [
     internationalTravel3,
     // "Exploring Pattaya City, Thailand",
-    "International Travel and Global Exposure – Chennai International Airport, India",
-    // internationalTravelDescription,
-    indiaTravelDescription,
+    "International Travel and Global Exposure – Pattaya, Thailand",
+    thailandTravelDescription,
   ],
   [
     internationalTravel4,
     // "Taylor’s University, Malaysia",
-    "International Travel and Global Exposure – Chennai International Airport, India",
-    // internationalTravelDescription,
-    indiaTravelDescription,
+    "Academic & International Experience – Taylor’s University, Malaysia",
+    malaysiaTravelDescription3,
   ],
   [
     internationalTravel5,
     // "Petronas Twin Towers, Malaysia",
-    "International Travel and Global Exposure – Chennai International Airport, India",
-    // internationalTravelDescription,
-    indiaTravelDescription,
+    "International Travel and Global Exposure – PETRONAS Twin Towers, Kuala Lumpur, Malaysia",
+    malaysiaTravelDescription4,
   ],
   [
     internationalTravel6,
     // "International Travel & Global Exposure",
     "International Travel and Global Exposure – Chennai International Airport, India",
-    // internationalTravelDescription,
     indiaTravelDescription,
   ],
   [
     internationalTravel7,
     // "Marina Bay Sands, Singapore",
-    "International Travel and Global Exposure – Chennai International Airport, India",
-    // internationalTravelDescription,
-    indiaTravelDescription,
+    "International Travel and Global Exposure – Marina Bay Sands, Singapore",
+    singaporeTravelDescription,
   ],
 ];
 
