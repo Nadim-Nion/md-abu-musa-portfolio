@@ -51,7 +51,7 @@ export const Home = () => {
             Healthcare Management |
             <br /> Pharmaceutical Sales & Marketing
           </h3>
-          <p>
+          <p className="text-justify">
             An MBA-qualified professional with 13 years of pharmaceutical
             industry experience in sales, marketing, business development, and
             team leadership. My research interests include strategic leadership,
