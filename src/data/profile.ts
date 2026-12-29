@@ -95,6 +95,9 @@ const malaysiaDescription =
 const internationalTravelDescription =
   "Travel Memories from Thailand, Singapore, India and Malaysia";
 
+const indiaTravelDescription =
+  "Capturing a travel moment at Chennai International Airport, India, as part of my international travel experience and exposure to global connectivity at Kolkata, Vellore and Chennai.";
+
 // Gallery Data
 export const photos: GalleryPhoto[] = [
   // Academic Achievements
@@ -163,8 +166,10 @@ export const photos: GalleryPhoto[] = [
   // International Travel & Global Exposure
   [
     internationalTravel1,
-    "International Travel & Global Exposure",
-    internationalTravelDescription,
+    // "International Travel & Global Exposure",
+    "International Travel and Global Exposure – Chennai International Airport, India",
+    // internationalTravelDescription,
+    indiaTravelDescription,
   ],
   [
     internationalTravel2,
