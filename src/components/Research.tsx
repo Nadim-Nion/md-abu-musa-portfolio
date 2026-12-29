@@ -9,7 +9,7 @@ export const Research = () => (
         An Analysis of Strategic Business Development Practices in the Global
         Healthcare Industry
       </h3>
-      <p>
+      <p className="text-justify">
         My MBA project focused on strategic marketing and business development
         in healthcare. For doctoral study, I’m interested in how sales
         leadership affects team performance and how collaboration with
