@@ -5,7 +5,7 @@ export const About = () => (
       {/* <h2>From fieldwork to research</h2> */}
       <h2>From Industry Experience to Academic Research</h2>
     </div>
-    <div>
+    <div className="text-justify">
       {/* <h3>From Industry Experience to Academic Research</h3> */}
       <p>
         My professional journey spans 13 years in the pharmaceutical industry,
